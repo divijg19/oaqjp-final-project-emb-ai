@@ -1,4 +1,4 @@
-
+"""Flask web application for Watson NLP emotion detection."""
 
 from flask import Flask, render_template, request
 from EmotionDetection import emotion_detection
